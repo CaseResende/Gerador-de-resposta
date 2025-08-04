@@ -1,13 +1,20 @@
-# Gerador de Resposta para GLPI
+# 📝 Gerador de Resposta para GLPI
 
-## Descrição
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
+![Flet](https://img.shields.io/badge/Flet-Framework-orange)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Status-Ativo-success)
+
+## 📌 Descrição
 Este projeto foi desenvolvido para auxiliar na geração de padrões de resposta de chamados para criação de usuário e senha para novos funcionários.
 
 O programa recebe o nome completo do usuário, formata a exibição do nome e gera automaticamente uma saudação, um nome de usuário ou e-mail, além de criar uma senha baseada em suas iniciais e na data atual.
 
 O projeto também possui uma interface gráfica interativa utilizando a biblioteca **Flet**, tornando o uso mais intuitivo e acessível.
 
-## Funcionalidades
+---
+
+## ⚙️ Funcionalidades
 - **Formata o nome do usuário** com as iniciais em maiúsculo.
 - **Remove acentos** para a geração do nome de usuário e e-mail.
 - **Permite escolher** entre gerar um **usuário do Active Directory (AD)** ou um **e-mail institucional**.
@@ -15,7 +22,10 @@ O projeto também possui uma interface gráfica interativa utilizando a bibliote
 - **Exibe uma mensagem de saudação** baseada no horário atual.
 - **Interface gráfica interativa** para facilitar o uso do sistema.
 
-## Estrutura do Projeto
+---
+
+## 📂 Estrutura do Projeto
+
 ```
 /
 ├── gerador_de_resposta.py
@@ -85,11 +95,11 @@ Att...
 ### Via Linha de Comando (sem interface gráfica)
 1. Certifique-se de ter o Python instalado.
 2. Clone ou baixe este repositório.
-3. Execute o arquivo principal:
+3. Execute o arquivo da interface gráfica:
    ```sh
-   gerador_de_resposta.py
+   interface_flet.py
    ```
-4. Escolha a opção desejada e insira o nome completo.
+4. Preencha o formulário com as informações solicitadas (escolha entre AD ou E-mail e nome completo) e clique em **Gerar resposta**.
 
 ## 🔥 Melhorias Futuras
 - Melhorar a interface gráfica com mais recursos interativos.
