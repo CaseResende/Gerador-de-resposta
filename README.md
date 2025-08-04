@@ -95,11 +95,11 @@ Att...
 ### Via Linha de Comando (sem interface gráfica)
 1. Certifique-se de ter o Python instalado.
 2. Clone ou baixe este repositório.
-3. Execute o arquivo da interface gráfica:
+3. Execute o arquivo principal:
    ```sh
-   interface_flet.py
+   gerador_de_resposta.py
    ```
-4. Preencha o formulário com as informações solicitadas (escolha entre AD ou E-mail e nome completo) e clique em **Gerar resposta**.
+4. Escolha a opção desejada e insira o nome completo.
 
 ## 🔥 Melhorias Futuras
 - Melhorar a interface gráfica com mais recursos interativos.
