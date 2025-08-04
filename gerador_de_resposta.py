@@ -12,12 +12,14 @@ def gerar_texto_resposta(escolha: str, nome_completo: str) -> str:
     resposta += 'Nome formatado: '
 
     for indice, nome in enumerate(nome_separado):
-        resposta += nome.capitalize() + ' '
         if nome not in 'de, da, do, dos, das':
+            resposta += nome.capitalize() + ' '
             if indice == 0:
                 iniciais.append(nome[0].upper())
             else:
                 iniciais.append(nome[0])
+        else:
+            resposta += nome + ' '
 
     resposta += '\n'
 
